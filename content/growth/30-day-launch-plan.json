@@ -1,0 +1,328 @@
+{
+  "channelConcept": "Professor Paws & The Curiosity Clues",
+  "madeForKidsDefault": true,
+  "complianceAuditReminder": "Unverified Google Cloud API projects lock videos.insert uploads to private until YouTube API Services Compliance Audit passes.",
+  "totalDrops": 36,
+  "longFormCount": 6,
+  "shortsCount": 30,
+  "schedule": [
+    {
+      "day": 1,
+      "publishAtIso": "2026-12-20T14:00:00.000Z",
+      "assetKind": "long_form",
+      "episodeRef": "ep01",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Why Do Heavy Clouds Float in the Sky? | Science Mystery for Kids"
+    },
+    {
+      "day": 1,
+      "publishAtIso": "2026-12-20T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep01-short-01",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #1: Why Do Heavy Clouds Float in the Sky? #Shorts",
+      "relatedVideoTarget": "ep01"
+    },
+    {
+      "day": 2,
+      "publishAtIso": "2026-12-21T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep01-short-02",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #2: Why Do Heavy Clouds Float in the Sky? #Shorts",
+      "relatedVideoTarget": "ep01"
+    },
+    {
+      "day": 3,
+      "publishAtIso": "2026-12-22T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep01-short-03",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #3: Why Do Heavy Clouds Float in the Sky? #Shorts",
+      "relatedVideoTarget": "ep01"
+    },
+    {
+      "day": 4,
+      "publishAtIso": "2026-12-23T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep01-short-04",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #4: Why Do Heavy Clouds Float in the Sky? #Shorts",
+      "relatedVideoTarget": "ep01"
+    },
+    {
+      "day": 5,
+      "publishAtIso": "2026-12-24T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep01-short-05",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #5: Why Do Heavy Clouds Float in the Sky? #Shorts",
+      "relatedVideoTarget": "ep01"
+    },
+    {
+      "day": 6,
+      "publishAtIso": "2026-12-25T14:00:00.000Z",
+      "assetKind": "long_form",
+      "episodeRef": "ep02",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Why Is the Ocean Salty (And Rivers Are Not)? | Science Mystery for Kids"
+    },
+    {
+      "day": 6,
+      "publishAtIso": "2026-12-25T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep02-short-01",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #6: Why Is the Ocean Salty (And Rivers Are Not)? #Shorts",
+      "relatedVideoTarget": "ep02"
+    },
+    {
+      "day": 7,
+      "publishAtIso": "2026-12-26T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep02-short-02",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #7: Why Is the Ocean Salty (And Rivers Are Not)? #Shorts",
+      "relatedVideoTarget": "ep02"
+    },
+    {
+      "day": 8,
+      "publishAtIso": "2026-12-27T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep02-short-03",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #8: Why Is the Ocean Salty (And Rivers Are Not)? #Shorts",
+      "relatedVideoTarget": "ep02"
+    },
+    {
+      "day": 9,
+      "publishAtIso": "2026-12-28T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep02-short-04",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #9: Why Is the Ocean Salty (And Rivers Are Not)? #Shorts",
+      "relatedVideoTarget": "ep02"
+    },
+    {
+      "day": 10,
+      "publishAtIso": "2026-12-29T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep02-short-05",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #10: Why Is the Ocean Salty (And Rivers Are Not)? #Shorts",
+      "relatedVideoTarget": "ep02"
+    },
+    {
+      "day": 11,
+      "publishAtIso": "2026-12-30T14:00:00.000Z",
+      "assetKind": "long_form",
+      "episodeRef": "ep03",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Why Doesn't the Moon Fall Down onto Earth? | Science Mystery for Kids"
+    },
+    {
+      "day": 11,
+      "publishAtIso": "2026-12-30T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep03-short-01",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Curiosity Riddle #11: Why Doesn't the Moon Fall Down onto Earth? #Shorts",
+      "relatedVideoTarget": "ep03"
+    },
+    {
+      "day": 12,
+      "publishAtIso": "2026-12-31T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep03-short-02",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Curiosity Riddle #12: Why Doesn't the Moon Fall Down onto Earth? #Shorts",
+      "relatedVideoTarget": "ep03"
+    },
+    {
+      "day": 13,
+      "publishAtIso": "2027-01-01T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep03-short-03",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Curiosity Riddle #13: Why Doesn't the Moon Fall Down onto Earth? #Shorts",
+      "relatedVideoTarget": "ep03"
+    },
+    {
+      "day": 14,
+      "publishAtIso": "2027-01-02T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep03-short-04",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Curiosity Riddle #14: Why Doesn't the Moon Fall Down onto Earth? #Shorts",
+      "relatedVideoTarget": "ep03"
+    },
+    {
+      "day": 15,
+      "publishAtIso": "2027-01-03T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep03-short-05",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Curiosity Riddle #15: Why Doesn't the Moon Fall Down onto Earth? #Shorts",
+      "relatedVideoTarget": "ep03"
+    },
+    {
+      "day": 16,
+      "publishAtIso": "2027-01-04T14:00:00.000Z",
+      "assetKind": "long_form",
+      "episodeRef": "ep04",
+      "seriesPlaylist": "Animal Superpowers",
+      "titleTemplate": "How Do Geckos Walk Upside Down on Glass? | Science Mystery for Kids"
+    },
+    {
+      "day": 16,
+      "publishAtIso": "2027-01-04T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep04-short-01",
+      "seriesPlaylist": "Animal Superpowers",
+      "titleTemplate": "Curiosity Riddle #16: How Do Geckos Walk Upside Down on Glass? #Shorts",
+      "relatedVideoTarget": "ep04"
+    },
+    {
+      "day": 17,
+      "publishAtIso": "2027-01-05T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep04-short-02",
+      "seriesPlaylist": "Animal Superpowers",
+      "titleTemplate": "Curiosity Riddle #17: How Do Geckos Walk Upside Down on Glass? #Shorts",
+      "relatedVideoTarget": "ep04"
+    },
+    {
+      "day": 18,
+      "publishAtIso": "2027-01-06T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep04-short-03",
+      "seriesPlaylist": "Animal Superpowers",
+      "titleTemplate": "Curiosity Riddle #18: How Do Geckos Walk Upside Down on Glass? #Shorts",
+      "relatedVideoTarget": "ep04"
+    },
+    {
+      "day": 19,
+      "publishAtIso": "2027-01-07T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep04-short-04",
+      "seriesPlaylist": "Animal Superpowers",
+      "titleTemplate": "Curiosity Riddle #19: How Do Geckos Walk Upside Down on Glass? #Shorts",
+      "relatedVideoTarget": "ep04"
+    },
+    {
+      "day": 20,
+      "publishAtIso": "2027-01-08T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep04-short-05",
+      "seriesPlaylist": "Animal Superpowers",
+      "titleTemplate": "Curiosity Riddle #20: How Do Geckos Walk Upside Down on Glass? #Shorts",
+      "relatedVideoTarget": "ep04"
+    },
+    {
+      "day": 21,
+      "publishAtIso": "2027-01-09T14:00:00.000Z",
+      "assetKind": "long_form",
+      "episodeRef": "ep05",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "How Do Rainbows Appear After Rain? | Science Mystery for Kids"
+    },
+    {
+      "day": 21,
+      "publishAtIso": "2027-01-09T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep05-short-01",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #21: How Do Rainbows Appear After Rain? #Shorts",
+      "relatedVideoTarget": "ep05"
+    },
+    {
+      "day": 22,
+      "publishAtIso": "2027-01-10T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep05-short-02",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #22: How Do Rainbows Appear After Rain? #Shorts",
+      "relatedVideoTarget": "ep05"
+    },
+    {
+      "day": 23,
+      "publishAtIso": "2027-01-11T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep05-short-03",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #23: How Do Rainbows Appear After Rain? #Shorts",
+      "relatedVideoTarget": "ep05"
+    },
+    {
+      "day": 24,
+      "publishAtIso": "2027-01-12T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep05-short-04",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #24: How Do Rainbows Appear After Rain? #Shorts",
+      "relatedVideoTarget": "ep05"
+    },
+    {
+      "day": 25,
+      "publishAtIso": "2027-01-13T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep05-short-05",
+      "seriesPlaylist": "Everyday Science Mysteries",
+      "titleTemplate": "Curiosity Riddle #25: How Do Rainbows Appear After Rain? #Shorts",
+      "relatedVideoTarget": "ep05"
+    },
+    {
+      "day": 26,
+      "publishAtIso": "2027-01-14T14:00:00.000Z",
+      "assetKind": "long_form",
+      "episodeRef": "ep06",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Why Do Stars Twinkle Only at Night? | Science Mystery for Kids"
+    },
+    {
+      "day": 26,
+      "publishAtIso": "2027-01-14T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep06-short-01",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Curiosity Riddle #26: Why Do Stars Twinkle Only at Night? #Shorts",
+      "relatedVideoTarget": "ep06"
+    },
+    {
+      "day": 27,
+      "publishAtIso": "2027-01-15T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep06-short-02",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Curiosity Riddle #27: Why Do Stars Twinkle Only at Night? #Shorts",
+      "relatedVideoTarget": "ep06"
+    },
+    {
+      "day": 28,
+      "publishAtIso": "2027-01-16T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep06-short-03",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Curiosity Riddle #28: Why Do Stars Twinkle Only at Night? #Shorts",
+      "relatedVideoTarget": "ep06"
+    },
+    {
+      "day": 29,
+      "publishAtIso": "2027-01-17T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep06-short-04",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Curiosity Riddle #29: Why Do Stars Twinkle Only at Night? #Shorts",
+      "relatedVideoTarget": "ep06"
+    },
+    {
+      "day": 30,
+      "publishAtIso": "2027-01-18T16:30:00.000Z",
+      "assetKind": "short",
+      "episodeRef": "ep06-short-05",
+      "seriesPlaylist": "Space Mysteries",
+      "titleTemplate": "Curiosity Riddle #30: Why Do Stars Twinkle Only at Night? #Shorts",
+      "relatedVideoTarget": "ep06"
+    }
+  ]
+}

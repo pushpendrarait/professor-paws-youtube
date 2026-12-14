@@ -1,0 +1,67 @@
+{
+  "id": "ep01-short-03",
+  "shortNumber": 3,
+  "parentEpisodeId": "ep01",
+  "title": "The Invisible Warm Air Elevator in the Sky!",
+  "seoTitle": "The Invisible Elevator Holding Up Clouds! #Shorts #ScienceMystery",
+  "description": "Sunshine turns the ground into an invisible air elevator! Learn how updrafts keep clouds floating—full episode linked below!\n#Shorts #ScienceMystery #KidsLearning #ProfessorPaws",
+  "hookBanner": "INVISIBLE SKY ELEVATOR!",
+  "durationSec": 25,
+  "selfDeclaredMadeForKids": true,
+  "containsSyntheticMedia": false,
+  "relatedVideoTitle": "Why Do Heavy Clouds Float in the Sky? | Ep 1",
+  "tags": [
+    "shorts",
+    "updraft",
+    "kids science",
+    "educational"
+  ],
+  "scenes": [
+    {
+      "id": "s03-clue",
+      "title": "Warm Air Elevator Trick",
+      "stage": "short_clue",
+      "visualMode": "science_diagram",
+      "durationSec": 25,
+      "backdropTheme": "sky_observatory",
+      "visualPrompt": "Animated sunny ground radiating golden warm air arrows that bounce smiling cloud droplets skyward.",
+      "activeCharacters": [
+        "paws",
+        "pip"
+      ],
+      "diagram": {
+        "heading": "WARM AIR UPDRAFT",
+        "diagramType": "updraft_wind",
+        "highlightLabel": "Sun warms ground -> Air rises!",
+        "factBullets": [
+          "Sun warms Earth's surface",
+          "Warm air rises upward",
+          "Updrafts hold cloud droplets aloft!"
+        ]
+      },
+      "lines": [
+        {
+          "speaker": "paws",
+          "text": "Did you know the Sun builds an invisible elevator in the sky every sunny day?",
+          "emotion": "excited",
+          "durationSec": 8,
+          "sfxCue": "sparkle"
+        },
+        {
+          "speaker": "pip",
+          "text": "Warm air rises from the ground and bounces tiny cloud droplets right back up!",
+          "emotion": "playful",
+          "durationSec": 9,
+          "sfxCue": "whoosh"
+        },
+        {
+          "speaker": "paws",
+          "text": "Tap the Related Video below for the full cloud detective adventure!",
+          "emotion": "encouraging",
+          "durationSec": 8,
+          "sfxCue": "chime"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+import { validateCharacterBible, type CharacterBible } from "../schema/episode.ts";
+
+export const CHARACTER_BIBLE: CharacterBible = validateCharacterBible({
+  showTitle: "Professor Paws & The Curiosity Clues",
+  targetAudience: "Kids ages 5-10 (plus parent co-viewing)",
+  artDirection: {
+    styleName: "Warm Stylized Storybook 2.5D + Crisp Vector STEM Diagrams",
+    aspectRatios: {
+      longForm: "16:9",
+      shorts: "9:16",
+      thumbnail: "16:9",
+    },
+    palette: {
+      skyBlue: "#1E88E5",
+      sunshineGold: "#FFC107",
+      pawsGinger: "#F57C00",
+      pipTeal: "#00ACC1",
+      gizmoViolet: "#7E57C2",
+      cloudWhite: "#F8FAFC",
+      inkNavy: "#0F172A",
+      emeraldClue: "#10B981",
+      coralAlert: "#FF5252",
+    },
+    typography: {
+      headingFont: "Fredoka, Nunito, Segoe UI, sans-serif",
+      captionFont: "Nunito, Segoe UI, sans-serif",
+      minCaptionSizePx: 42,
+    },
+    keyframePromptPrefix:
+      "Stylized 2.5D children's animated mystery series frame, Pixar-meets-storybook clean shapes, bright expressive faces, soft rim lighting, uncluttered readable background, 100% kid-safe, non-photorealistic cartoon illustration",
+    negativePrompt:
+      "photorealistic, scary, dark horror, gritty, sharp weapons, distorted text, extra limbs, cluttered background",
+  },
+  characters: [
+    {
+      id: "paws",
+      displayName: "Professor Paws",
+      role: "Lead Curiosity Detective",
+      species: "Ginger Tabby Cat",
+      ageAppeal: "Energetic, warm mentor figure for ages 5-10",
+      visualSignature:
+        "Warm orange tabby cat wearing oversized teal detective goggles on forehead, tiny brass magnifying glass, and a navy Explorer vest with brass buttons",
+      primaryColor: "#F57C00",
+      accentColor: "#00ACC1",
+      catchphrase: "Every big mystery starts with one curious question!",
+      voiceProfile: {
+        tone: "Warm, enthusiastic, friendly detective mentor",
+        pace: "Clear 135-145 wpm with excited pauses before clues",
+        elevenLabsModel: "eleven_multilingual_v2",
+        defaultVoiceId: "pNInz6obpgDQGcFmaJgB",
+        stability: 0.48,
+        similarityBoost: 0.78,
+      },
+    },
+    {
+      id: "pip",
+      displayName: "Pip",
+      role: "Pocket Science Owl Sidekick",
+      species: "Tiny Teal Barn Owl",
+      ageAppeal: "Relatable curious kid voice asking the exact questions 5-8 year olds think",
+      visualSignature:
+        "Round teal-and-cream little owl wearing a bright yellow knit scarf and holding a miniature glowing clue notebook",
+      primaryColor: "#00ACC1",
+      accentColor: "#FFC107",
+      catchphrase: "Hoo-ray! Wait... how does THAT work?!",
+      voiceProfile: {
+        tone: "Bright, bubbly, curious youngster",
+        pace: "Lively 145-155 wpm",
+        elevenLabsModel: "eleven_multilingual_v2",
+        defaultVoiceId: "EXAVITQu4vr4xnSDxMaL",
+        stability: 0.42,
+        similarityBoost: 0.75,
+      },
+    },
+    {
+      id: "gizmo",
+      displayName: "Dr. Gizmo",
+      role: "Hologram Riddle & Experiment Drone",
+      species: "Floating Firefly Robot",
+      ageAppeal: "Appeals strongly to ages 7-10 STEM & gadget fans",
+      visualSignature:
+        "Friendly rounded violet-and-gold floating drone with twin glowing antennae and a belly screen that projects science diagrams and 10-second riddle clocks",
+      primaryColor: "#7E57C2",
+      accentColor: "#FFC107",
+      catchphrase: "Curiosity Scanner activated! Ten seconds on the Clue Clock!",
+      voiceProfile: {
+        tone: "Cheerful, crisp, playful helper bot",
+        pace: "Steady 140 wpm",
+        elevenLabsModel: "eleven_turbo_v2_5",
+        defaultVoiceId: "TxGEqnHWrfWFTfGW9XjX",
+        stability: 0.62,
+        similarityBoost: 0.8,
+      },
+    },
+    {
+      id: "narrator",
+      displayName: "Storyteller",
+      role: "Warm Scene Transition Narrator",
+      species: "Off-screen Guide",
+      ageAppeal: "Smoothly bridges scenes and chapter transitions",
+      visualSignature: "Off-screen",
+      primaryColor: "#0F172A",
+      accentColor: "#1E88E5",
+      catchphrase: "Let's zoom in closer!",
+      voiceProfile: {
+        tone: "Gentle, crisp children's documentary narrator",
+        pace: "135 wpm",
+        elevenLabsModel: "eleven_multilingual_v2",
+        defaultVoiceId: "21m00Tcm4TlvDq8ikWAM",
+        stability: 0.58,
+        similarityBoost: 0.75,
+      },
+    },
+  ],
+});

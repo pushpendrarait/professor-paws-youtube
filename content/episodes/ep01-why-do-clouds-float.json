@@ -1,0 +1,361 @@
+{
+  "id": "ep01",
+  "episodeNumber": 1,
+  "seriesName": "Everyday Science Mysteries",
+  "title": "Why Do Heavy Clouds Float in the Sky?",
+  "seoTitle": "Why Do Heavy Clouds Float? | Science Mystery & Riddles for Kids (Ages 5-10)",
+  "thumbnailHeadline": "WHY DO CLOUDS FLOAT?",
+  "description": "Professor Paws and Pip spot a giant fluffy cumulus cloud weighing as much as 100 elephants—wait, if it's that heavy, why doesn't it fall right onto the treehouse?!\n\nJoin Professor Paws, Pip the Pocket Science Owl, and Dr. Gizmo for a fun STEM mystery packed with visual clues, a 10-second interactive riddle pause, and a cool kitchen-science experiment you can imagine at home!\n\nChapters:\n00:00 Cold Open: The 100-Elephant Cloud Mystery\n00:35 Clue 1: What Is a Cloud Actually Made Of?\n02:15 Clue 2: The Invisible Warm Air Elevator\n04:05 Interactive 10-Second Riddle Challenge!\n05:15 Experiment Reveal: Why Droplets Beat Gravity\n07:20 Next Mystery Cliffhanger: Why Is the Ocean Salty?\n\nSeries: Everyday Science Mysteries | Professor Paws & The Curiosity Clues",
+  "chapters": [
+    {
+      "timestamp": "00:00",
+      "title": "Cold Open: The 100-Elephant Cloud Mystery"
+    },
+    {
+      "timestamp": "00:35",
+      "title": "Clue 1: What Is a Cloud Actually Made Of?"
+    },
+    {
+      "timestamp": "02:15",
+      "title": "Clue 2: The Invisible Warm Air Elevator"
+    },
+    {
+      "timestamp": "04:05",
+      "title": "Interactive 10-Second Riddle Challenge"
+    },
+    {
+      "timestamp": "05:15",
+      "title": "Experiment Reveal: Why Droplets Beat Gravity"
+    },
+    {
+      "timestamp": "07:20",
+      "title": "Next Mystery Cliffhanger"
+    }
+  ],
+  "targetAgeRange": "5-10",
+  "durationSec": 480,
+  "selfDeclaredMadeForKids": true,
+  "containsSyntheticMedia": false,
+  "tags": [
+    "science for kids",
+    "why do clouds float",
+    "stem mystery for kids",
+    "kids riddles",
+    "educational cartoon ages 5 to 10",
+    "professor paws",
+    "weather science for kids"
+  ],
+  "cliffhangerNextEpisode": {
+    "episodeId": "ep02",
+    "title": "Why Is the Ocean Salty (And Rivers Are Not)?",
+    "teaseLine": "Wait—our bottle of ocean water just arrived in the lab, and Pip thinks a giant salt shaker fell in! Find out the real clue in Episode 2!"
+  },
+  "scenes": [
+    {
+      "id": "ep01-s1-cold-open",
+      "title": "Cold Open: The 100-Elephant Cloud Mystery",
+      "stage": "cold_open",
+      "visualMode": "i2v_hero",
+      "durationSec": 35,
+      "backdropTheme": "sky_observatory",
+      "visualPrompt": "Professor Paws peering through a brass telescope on a sunny treehouse balcony while Pip points excitedly at a giant fluffy white cumulus cloud shaped faintly like an elephant.",
+      "activeCharacters": [
+        "paws",
+        "pip"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Whoa, Professor Paws! Look up! That puffy white cloud looks bigger than our whole treehouse!",
+          "emotion": "surprised",
+          "durationSec": 7,
+          "sfxCue": "whoosh"
+        },
+        {
+          "speaker": "paws",
+          "text": "Good eye, Pip! Here is a wild clue: an average fluffy cumulus cloud weighs about 500 tons—that is as heavy as 100 elephants!",
+          "emotion": "excited",
+          "durationSec": 11,
+          "sfxCue": "pop"
+        },
+        {
+          "speaker": "pip",
+          "text": "ONE HUNDRED ELEPHANTS?! Quick, grab an umbrella! Why isn't it crashing down on our heads right now?!",
+          "emotion": "surprised",
+          "durationSec": 9,
+          "sfxCue": "sparkle"
+        },
+        {
+          "speaker": "paws",
+          "text": "Every big mystery starts with one curious question! Let's fire up the Curiosity Lab and solve why heavy clouds float!",
+          "emotion": "encouraging",
+          "durationSec": 8,
+          "sfxCue": "chime"
+        }
+      ]
+    },
+    {
+      "id": "ep01-s2-clue-1",
+      "title": "Clue 1: What Is a Cloud Actually Made Of?",
+      "stage": "setup_clues",
+      "visualMode": "science_diagram",
+      "durationSec": 100,
+      "backdropTheme": "cloud_kingdom",
+      "visualPrompt": "Dr. Gizmo projects a bright glowing holographic zoom-in of a fluffy cloud breaking into millions of tiny sparkling blue water droplets.",
+      "activeCharacters": [
+        "paws",
+        "pip",
+        "gizmo"
+      ],
+      "diagram": {
+        "heading": "CLUE #1: TINY MICRO-DROPLETS",
+        "diagramType": "cloud_droplets",
+        "highlightLabel": "100x thinner than a human hair!",
+        "factBullets": [
+          "Clouds are NOT giant solid marshmallows.",
+          "They are made of billions of microscopic water droplets.",
+          "Each droplet is tiny and spread far apart across miles of sky!"
+        ]
+      },
+      "lines": [
+        {
+          "speaker": "gizmo",
+          "text": "Curiosity Scanner activated! Zooming inside the cloud at 10,000x magnification!",
+          "emotion": "excited",
+          "durationSec": 12,
+          "sfxCue": "sparkle"
+        },
+        {
+          "speaker": "pip",
+          "text": "Hey! It is not cotton candy at all! Those are tiny shimmering sparkles of water!",
+          "emotion": "curious",
+          "durationSec": 18,
+          "sfxCue": "pop"
+        },
+        {
+          "speaker": "paws",
+          "text": "Bingo, Pip! A cloud holds as much water as 100 elephants, true—but it is spread out over a giant sky neighborhood into billions of super-tiny droplets.",
+          "emotion": "thoughtful",
+          "durationSec": 32,
+          "sfxCue": "chime"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Imagine carrying 100 heavy water buckets at once versus misting tiny drops across an entire football field. Same total water, totally different spread!",
+          "emotion": "encouraging",
+          "durationSec": 24,
+          "sfxCue": "none"
+        },
+        {
+          "speaker": "pip",
+          "text": "Okay, even tiny drops fall eventually... right? Why don't they slowly drift to the ground?",
+          "emotion": "curious",
+          "durationSec": 14,
+          "sfxCue": "pop"
+        }
+      ]
+    },
+    {
+      "id": "ep01-s3-clue-2",
+      "title": "Clue 2: The Invisible Warm Air Elevator",
+      "stage": "setup_clues",
+      "visualMode": "remotion_25d",
+      "durationSec": 110,
+      "backdropTheme": "sky_observatory",
+      "visualPrompt": "Animated golden warm air currents rising upward from sunlit green hills like glowing elevator ribbons lifting tiny blue cloud droplets skyward.",
+      "activeCharacters": [
+        "paws",
+        "pip",
+        "gizmo"
+      ],
+      "diagram": {
+        "heading": "CLUE #2: WARM AIR UPDRAFTS",
+        "diagramType": "updraft_wind",
+        "highlightLabel": "Rising warm air pushes droplets UP!",
+        "factBullets": [
+          "The Sun warms the ground and the air right above it.",
+          "Warm air expands, becomes lighter, and rises like a hot-air balloon.",
+          "Rising updraft winds act like an invisible elevator holding cloud droplets up!"
+        ]
+      },
+      "lines": [
+        {
+          "speaker": "paws",
+          "text": "Watch what happens when sunshine warms the grass and rooftops below us. The air right above the warm ground heats up too!",
+          "emotion": "excited",
+          "durationSec": 28,
+          "sfxCue": "whoosh"
+        },
+        {
+          "speaker": "gizmo",
+          "text": "Thermal sensors glowing! Warm air expands and rises upward in gentle currents called updrafts!",
+          "emotion": "playful",
+          "durationSec": 26,
+          "sfxCue": "chime"
+        },
+        {
+          "speaker": "pip",
+          "text": "Whoa! It's like a giant invisible air trampoline! Even when a tiny droplet tries to sink a millimeter, the warm updraft bounces it back up!",
+          "emotion": "excited",
+          "durationSec": 32,
+          "sfxCue": "pop"
+        },
+        {
+          "speaker": "paws",
+          "text": "Exactly! And because the tiny droplets fall super slowly—slower than a feather—that gentle rising air keeps the whole 100-elephant cloud floating!",
+          "emotion": "encouraging",
+          "durationSec": 24,
+          "sfxCue": "sparkle"
+        }
+      ]
+    },
+    {
+      "id": "ep01-s4-riddle",
+      "title": "Interactive 10-Second Riddle Challenge!",
+      "stage": "riddle_pause",
+      "visualMode": "remotion_25d",
+      "durationSec": 70,
+      "backdropTheme": "riddle_stage",
+      "visualPrompt": "Dr. Gizmo glowing center stage projecting a bold 10-second Clue Clock and three bright colorful choice cards A, B, and C.",
+      "activeCharacters": [
+        "gizmo",
+        "paws",
+        "pip"
+      ],
+      "riddle": {
+        "question": "What finally makes a floating cloud drop its water as RAIN?",
+        "options": [
+          {
+            "label": "A",
+            "text": "A giant airplane sneezes on it"
+          },
+          {
+            "label": "B",
+            "text": "Tiny droplets bump and join into heavy drops"
+          },
+          {
+            "label": "C",
+            "text": "The Sun turns the cloud into ice cream"
+          }
+        ],
+        "correctOption": "B",
+        "countdownSec": 10,
+        "revealExplanation": "Millions of tiny droplets bump together into heavy raindrops that are too heavy for the warm air elevator to hold up!"
+      },
+      "lines": [
+        {
+          "speaker": "gizmo",
+          "text": "Curiosity Riddle Time! Put on your detective goggles! What finally makes a floating cloud drop its water as RAIN?",
+          "emotion": "excited",
+          "durationSec": 18,
+          "sfxCue": "chime"
+        },
+        {
+          "speaker": "paws",
+          "text": "Is it A: a giant airplane sneezes on it? B: tiny droplets bump and join into heavy drops? Or C: the Sun turns it into ice cream? Ten seconds on the Clue Clock—shout out your guess!",
+          "emotion": "encouraging",
+          "durationSec": 26,
+          "sfxCue": "tick"
+        },
+        {
+          "speaker": "pip",
+          "text": "Ding-ding-ding! Time's up! The answer is B! When tiny droplets bump together and grow big and heavy, the warm air elevator can't lift them anymore—and splash, it rains!",
+          "emotion": "excited",
+          "durationSec": 26,
+          "sfxCue": "ding"
+        }
+      ]
+    },
+    {
+      "id": "ep01-s5-experiment",
+      "title": "Experiment Reveal: Why Droplets Beat Gravity",
+      "stage": "experiment_reveal",
+      "visualMode": "science_diagram",
+      "durationSec": 125,
+      "backdropTheme": "treehouse_lab",
+      "visualPrompt": "Professor Paws and Pip in the bright treehouse lab watching a gentle hairdryer blow a ping-pong ball and tissue confetti upward while a heavy marble drops straight down.",
+      "activeCharacters": [
+        "paws",
+        "pip",
+        "gizmo"
+      ],
+      "diagram": {
+        "heading": "CLOUD LIFT VS. RAINDROP FALL",
+        "diagramType": "rain_cycle",
+        "highlightLabel": "1 raindrop = ~1 million cloud droplets!",
+        "factBullets": [
+          "1 tiny cloud droplet: lifted easily by rising warm air.",
+          "1 million droplets combined = 1 heavy raindrop!",
+          "Gravity wins only when droplets merge and get too heavy for updrafts."
+        ]
+      },
+      "lines": [
+        {
+          "speaker": "paws",
+          "text": "Let's test this in our Curiosity Lab! Imagine tiny bits of fluffy tissue paper floating above a gentle upward breeze.",
+          "emotion": "curious",
+          "durationSec": 30,
+          "sfxCue": "whoosh"
+        },
+        {
+          "speaker": "pip",
+          "text": "They dance right in mid-air! Now what happens if we squish all the paper into one tight, heavy ball?",
+          "emotion": "excited",
+          "durationSec": 30,
+          "sfxCue": "pop"
+        },
+        {
+          "speaker": "gizmo",
+          "text": "Data log confirmed! It takes roughly ONE MILLION tiny cloud droplets merging together to form just ONE single raindrop!",
+          "emotion": "surprised",
+          "durationSec": 35,
+          "sfxCue": "ding"
+        },
+        {
+          "speaker": "paws",
+          "text": "So next time you spot a 100-elephant cloud drifting across the sky, remember: it's floating on billions of tiny droplets riding an invisible warm air elevator!",
+          "emotion": "encouraging",
+          "durationSec": 30,
+          "sfxCue": "chime"
+        }
+      ]
+    },
+    {
+      "id": "ep01-s6-cliffhanger",
+      "title": "Next Mystery Cliffhanger: Why Is the Ocean Salty?",
+      "stage": "cliffhanger",
+      "visualMode": "i2v_hero",
+      "durationSec": 40,
+      "backdropTheme": "treehouse_lab",
+      "visualPrompt": "A glowing mystery crate labeled OCEAN SAMPLE arrives on a parachute into the treehouse lab as Pip sniffs a crystal of sea salt with wide eyes.",
+      "activeCharacters": [
+        "paws",
+        "pip",
+        "gizmo"
+      ],
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Wait—what just parachuted onto our lab table?! A jar of sparkly blue ocean water?!",
+          "emotion": "surprised",
+          "durationSec": 14,
+          "sfxCue": "whoosh"
+        },
+        {
+          "speaker": "paws",
+          "text": "Our next mystery clue! Why is the giant ocean super salty, while rivers and rainwater taste completely fresh?",
+          "emotion": "curious",
+          "durationSec": 16,
+          "sfxCue": "sparkle"
+        },
+        {
+          "speaker": "pip",
+          "text": "Did a giant sea monster drop a salt shaker?! Join us in the next episode of Professor Paws & The Curiosity Clues to find out!",
+          "emotion": "excited",
+          "durationSec": 10,
+          "sfxCue": "chime"
+        }
+      ]
+    }
+  ]
+}

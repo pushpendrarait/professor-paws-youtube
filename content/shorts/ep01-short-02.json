@@ -1,0 +1,78 @@
+{
+  "id": "ep01-short-02",
+  "shortNumber": 2,
+  "parentEpisodeId": "ep01",
+  "title": "How Many Cloud Droplets Make ONE Raindrop?",
+  "seoTitle": "How Many Cloud Droplets Make 1 Raindrop? #Shorts #KidsRiddle",
+  "description": "Think fast! Is a raindrop made of 10, 1,000, or 1 MILLION cloud droplets? Watch the full mystery in the Related Video!\n#Shorts #WeatherForKids #KidsSTEM #CuriosityClues",
+  "hookBanner": "1 RAINDROP = HOW MANY?",
+  "durationSec": 26,
+  "selfDeclaredMadeForKids": true,
+  "containsSyntheticMedia": false,
+  "relatedVideoTitle": "Why Do Heavy Clouds Float in the Sky? | Ep 1",
+  "tags": [
+    "shorts",
+    "raindrop",
+    "kids trivia",
+    "stem mystery"
+  ],
+  "scenes": [
+    {
+      "id": "s02-hook",
+      "title": "Raindrop Riddle",
+      "stage": "short_riddle",
+      "visualMode": "remotion_25d",
+      "durationSec": 26,
+      "backdropTheme": "cloud_kingdom",
+      "visualPrompt": "One huge smiling blue raindrop flexing next to tiny sparkling cloud mist droplets.",
+      "activeCharacters": [
+        "pip",
+        "gizmo",
+        "paws"
+      ],
+      "riddle": {
+        "question": "How many tiny cloud droplets make ONE raindrop?",
+        "options": [
+          {
+            "label": "A",
+            "text": "About 10 droplets"
+          },
+          {
+            "label": "B",
+            "text": "About 1,000 droplets"
+          },
+          {
+            "label": "C",
+            "text": "About 1 MILLION droplets!"
+          }
+        ],
+        "correctOption": "C",
+        "countdownSec": 5,
+        "revealExplanation": "One million microscopic cloud droplets merge together to form a single raindrop!"
+      },
+      "lines": [
+        {
+          "speaker": "pip",
+          "text": "Hold everything! How many tiny cloud droplets join together to make ONE raindrop?",
+          "emotion": "curious",
+          "durationSec": 8,
+          "sfxCue": "pop"
+        },
+        {
+          "speaker": "gizmo",
+          "text": "Is it A: 10, B: 1,000, or C: ONE MILLION? Five seconds on the Clue Clock!",
+          "emotion": "excited",
+          "durationSec": 9,
+          "sfxCue": "tick"
+        },
+        {
+          "speaker": "paws",
+          "text": "Answer: C—one million! Watch the full episode linked below to see why clouds float!",
+          "emotion": "encouraging",
+          "durationSec": 9,
+          "sfxCue": "ding"
+        }
+      ]
+    }
+  ]
+}
