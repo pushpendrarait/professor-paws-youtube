@@ -1,4 +1,4 @@
-import { definePlugin, runWorker, z } from "@paperclipai/plugin-sdk";
+import { definePlugin, runWorker } from "@paperclipai/plugin-sdk";
 
 const DEFAULT_STUDIO_URL = "http://127.0.0.1:3200";
 
@@ -92,12 +92,16 @@ const plugin = definePlugin({
       {
         displayName: "Submit YouTube Video Idea",
         description: "Start a new YouTube video job in the autonomous Paperclip YouTube Studio.",
-        parametersSchema: z.object({
-          idea: z.string(),
-          channelMode: z.enum(["kids_stem", "general"]).optional(),
-          format: z.enum(["long_form", "short"]).optional(),
-          videoEngine: z.enum(["auto", "google_veo", "remotion_preview"]).optional(),
-        }) as unknown as Record<string, unknown>,
+        parametersSchema: {
+          type: "object",
+          properties: {
+            idea: { type: "string", description: "Video idea or topic prompt" },
+            channelMode: { type: "string", enum: ["kids_stem", "general"] },
+            format: { type: "string", enum: ["long_form", "short"] },
+            videoEngine: { type: "string", enum: ["auto", "google_veo", "remotion_preview"] },
+          },
+          required: ["idea"],
+        },
       },
       async (args, runCtx) => {
         const studioUrl = await resolveStudioUrl(ctx, runCtx.companyId);
@@ -117,7 +121,10 @@ const plugin = definePlugin({
       {
         displayName: "List Studio Video Jobs",
         description: "List current autonomous video production jobs and download URLs.",
-        parametersSchema: z.object({}) as unknown as Record<string, unknown>,
+        parametersSchema: {
+          type: "object",
+          properties: {},
+        },
       },
       async (_args, runCtx) => {
         const studioUrl = await resolveStudioUrl(ctx, runCtx.companyId);

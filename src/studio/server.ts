@@ -312,6 +312,12 @@ export function createStudioServer(options: { port?: number } = {}) {
 
 const isEntrypoint = process.argv[1]?.replace(/\\/g, "/").endsWith("/src/studio/server.ts");
 if (isEntrypoint) {
+  process.on("unhandledRejection", (err) => {
+    console.error("Studio unhandledRejection:", err);
+  });
+  process.on("uncaughtException", (err) => {
+    console.error("Studio uncaughtException:", err);
+  });
   const { app, port, publicBaseUrl } = createStudioServer();
   app.listen(port, "127.0.0.1", () => {
     console.log(`Paperclip Autonomous YouTube Studio running at ${publicBaseUrl}`);
