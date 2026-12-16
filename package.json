@@ -2,11 +2,15 @@
   "name": "professor-paws-youtube",
   "version": "1.0.0",
   "private": true,
-  "description": "Professor Paws & The Curiosity Clues - Tier 2 Automated Kids (Ages 5-10) STEM YouTube Studio & Upload Pipeline",
+  "description": "Autonomous Paperclip YouTube Video Studio (Kids STEM + General Niche, Google Veo, TTS, Remotion/FFmpeg & YouTube Data API v3)",
   "type": "module",
   "scripts": {
     "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
     "cli": "node src/cli.ts",
+    "studio:web": "node src/studio/server.ts",
+    "build:web": "vite build --config web/vite.config.ts",
+    "build:plugin": "node paperclip-plugin/build.mjs",
     "export:batch": "node src/cli.ts export:batch",
     "auth:youtube": "node src/cli.ts auth:youtube",
     "render:thumb": "node src/cli.ts render:thumbnail --episode ep01",
@@ -18,18 +22,26 @@
     "render:remotion:short": "npx remotion render src/remotion/index.ts ShortTeaser out/shorts/ep01-short-01.mp4"
   },
   "dependencies": {
-    "ffmpeg-static": "^5.2.0",
-    "remotion": "^4.0.240",
-    "@remotion/cli": "^4.0.240",
     "@remotion/bundler": "^4.0.240",
+    "@remotion/cli": "^4.0.240",
     "@remotion/renderer": "^4.0.240",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "ffmpeg-static": "^5.2.0",
+    "lucide-react": "^0.475.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@types/node": "^22.10.2",
+    "@paperclipai/plugin-sdk": "^2026.1207.0",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
     "@types/react": "^18.3.17",
     "@types/react-dom": "^18.3.5",
-    "typescript": "^5.7.2"
+    "@vitejs/plugin-react": "^4.3.4",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0",
+    "@types/node": "^22.10.2"
   }
 }

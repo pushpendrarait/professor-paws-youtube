@@ -1,0 +1,15 @@
+{
+  "name": "paperclip-plugin-youtube-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous Paperclip YouTube Video Studio plugin (Idea -> Script -> Google Veo -> Download -> Approve & Publish)",
+  "paperclipPlugin": {
+    "manifest": "./dist/manifest.js",
+    "worker": "./dist/worker.js",
+    "ui": "./dist/ui"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

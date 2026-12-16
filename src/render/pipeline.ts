@@ -10,10 +10,28 @@ import type { EpisodeScript, ShortScript } from "../schema/episode.js";
 const REMOTION_ENTRY = path.resolve("src/remotion/index.ts");
 const PUBLIC_AUDIO_DIR = path.resolve("public/audio");
 
+function resolveChromeExecutable(): string | undefined {
+  const candidates = [
+    "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  ];
+  return candidates.find((p) => fs.existsSync(p));
+}
+
 async function prepareRemotionBundle(): Promise<string> {
   return bundle({
     entryPoint: REMOTION_ENTRY,
-    webpackOverride: (config) => config,
+    webpackOverride: (config) => ({
+      ...config,
+      resolve: {
+        ...config.resolve,
+        extensionAlias: {
+          ...(config.resolve?.extensionAlias ?? {}),
+          ".js": [".ts", ".tsx", ".js"],
+          ".jsx": [".tsx", ".jsx"],
+        },
+      },
+    }),
   });
 }
 
@@ -22,10 +40,12 @@ export async function renderEpisodeThumbnail(
   outDir = "out/thumbnails"
 ): Promise<{ outputPath: string; sizeBytes: number }> {
   const bundleLocation = await prepareRemotionBundle();
+  const browserExecutable = resolveChromeExecutable();
   const composition = await selectComposition({
     serveUrl: bundleLocation,
     id: "EpisodeThumbnail",
     inputProps: { episode },
+    browserExecutable,
   });
 
   const absOut = path.resolve(outDir, `${episode.id}-thumbnail.png`);
@@ -37,6 +57,7 @@ export async function renderEpisodeThumbnail(
     output: absOut,
     inputProps: { episode },
     imageFormat: "png",
+    browserExecutable,
   });
 
   const stats = fs.statSync(absOut);

@@ -11,7 +11,7 @@ export interface UploadJobInput {
   tags: string[];
   publishAtIso?: string;
   privacyStatus: "private" | "unlisted" | "public";
-  selfDeclaredMadeForKids: true;
+  selfDeclaredMadeForKids: boolean;
   containsSyntheticMedia: boolean;
   playlistTitle?: string;
   categoryId?: string;
@@ -21,6 +21,8 @@ export interface UploadJobResult {
   assetId: string;
   dryRun: boolean;
   videoId?: string;
+  youtubeUrl?: string;
+  studioUrl?: string;
   thumbnailUploaded: boolean;
   playlistItemId?: string;
   quotaUnitsEstimated: number;
@@ -73,7 +75,7 @@ export async function uploadVideoToYouTube(
 
   const refreshToken = process.env.YOUTUBE_REFRESH_TOKEN?.trim();
   if (!refreshToken) {
-    throw new Error("Missing YOUTUBE_REFRESH_TOKEN in .env. Run `npm run auth:youtube` first.");
+    throw new Error("Missing YOUTUBE_REFRESH_TOKEN in .env. Connect YouTube OAuth first.");
   }
 
   const cfg = loadOAuthClientConfig();
@@ -124,7 +126,7 @@ export async function uploadVideoToYouTube(
     throw new Error("YouTube upload succeeded without returning a videoId.");
   }
 
-  // Step 2: Set 1280x720 custom thumbnail
+  // Step 2: Set 1280x720 custom thumbnail (non-fatal if channel hasn't verified phone for custom thumbnails yet)
   let thumbnailUploaded = false;
   if (job.thumbnailPath) {
     const thumbBytes = fs.readFileSync(path.resolve(job.thumbnailPath));
@@ -139,10 +141,11 @@ export async function uploadVideoToYouTube(
         body: thumbBytes,
       }
     );
-    if (!thumbRes.ok) {
+    if (thumbRes.ok) {
+      thumbnailUploaded = true;
+    } else if (thumbRes.status !== 403) {
       throw new Error(`YouTube thumbnails.set failed (${thumbRes.status}): ${await thumbRes.text()}`);
     }
-    thumbnailUploaded = true;
   }
 
   // Step 3: Route into themed Series Playlist
@@ -164,7 +167,7 @@ export async function uploadVideoToYouTube(
         body: JSON.stringify({
           snippet: {
             title: job.playlistTitle,
-            description: `Auto-play kids STEM mystery series: ${job.playlistTitle}`,
+            description: `Series playlist: ${job.playlistTitle}`,
           },
           status: { privacyStatus: "public" },
         }),
@@ -193,6 +196,8 @@ export async function uploadVideoToYouTube(
     assetId: job.assetId,
     dryRun: false,
     videoId,
+    youtubeUrl: `https://www.youtube.com/watch?v=${videoId}`,
+    studioUrl: `https://studio.youtube.com/video/${videoId}/edit`,
     thumbnailUploaded,
     playlistItemId,
     quotaUnitsEstimated,

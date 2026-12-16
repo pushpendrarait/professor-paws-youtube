@@ -8,3 +8,4 @@ token.json
 *.secrets.json
 .remotion/
 tmp/
+public/audio/

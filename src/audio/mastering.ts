@@ -9,6 +9,7 @@ export function resolveFfmpegBinary(): string | null {
   const candidates = [
     path.resolve("node_modules/ffmpeg-static/ffmpeg.exe"),
     path.resolve("node_modules/ffmpeg-static/ffmpeg"),
+    path.resolve("node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe"),
     "C:\\ffmpeg\\bin\\ffmpeg.exe",
   ];
   for (const c of candidates) {
@@ -24,6 +25,27 @@ export interface LoudnormStats {
   targetI: number;
   targetTp: number;
   outputPath: string;
+  durationSec?: number;
+}
+
+export async function probeMediaDurationSec(filePath: string): Promise<number> {
+  const ffmpegBin = resolveFfmpegBinary();
+  if (!ffmpegBin || !fs.existsSync(filePath)) return 0;
+
+  try {
+    await execFileAsync(ffmpegBin, ["-i", filePath]);
+    return 0;
+  } catch (err) {
+    const stderr = (err as { stderr?: string })?.stderr ?? "";
+    const match = stderr.match(/Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)/);
+    if (match) {
+      const h = Number(match[1]);
+      const m = Number(match[2]);
+      const s = Number(match[3]);
+      return Number((h * 3600 + m * 60 + s).toFixed(2));
+    }
+    return 0;
+  }
 }
 
 function concatWavBuffers(wavFiles: string[], outputWavPath: string): void {
@@ -67,18 +89,19 @@ function concatWavBuffers(wavFiles: string[], outputWavPath: string): void {
 }
 
 /**
- * Concatenates per-line audio files and masters to YouTube Kids target -14 LUFS / -1.0 dBTP.
- * Uses ffmpeg when available, and falls back to pure-Node 48kHz WAV concatenation when offline.
+ * Concatenates per-line audio files (handling heterogeneous sample rates/formats via filter_complex)
+ * and masters to YouTube Kids target -14 LUFS / -1.0 dBTP.
  */
 export async function concatAndMasterAudio(
   audioFiles: string[],
-  outputAudioPath: string
+  outputAudioPath: string,
+  options: { forcePureNode?: boolean } = {}
 ): Promise<LoudnormStats> {
   if (audioFiles.length === 0) {
     throw new Error("No audio files provided to concatAndMasterAudio.");
   }
 
-  const ffmpegBin = resolveFfmpegBinary();
+  const ffmpegBin = options.forcePureNode ? null : resolveFfmpegBinary();
   const absOut = path.resolve(outputAudioPath);
   const workDir = path.dirname(absOut);
   fs.mkdirSync(workDir, { recursive: true });
@@ -96,24 +119,26 @@ export async function concatAndMasterAudio(
     };
   }
 
-  const concatListPath = path.join(workDir, "concat-list.txt");
-  const normalizedInputs = audioFiles.map((f) => `file '${path.resolve(f).replace(/'/g, "'\\''")}'`);
-  fs.writeFileSync(concatListPath, normalizedInputs.join("\n"), "utf8");
-
   const intermediateWav = path.join(workDir, "concat-raw.wav");
+  const inputArgs: string[] = [];
+  const filterInputs: string[] = [];
+  const concatRefs: string[] = [];
+
+  audioFiles.forEach((f, idx) => {
+    inputArgs.push("-i", path.resolve(f));
+    filterInputs.push(`[${idx}:a]aresample=48000,aformat=sample_fmts=s16:channel_layouts=stereo[a${idx}]`);
+    concatRefs.push(`[a${idx}]`);
+  });
+
+  const filterGraph = `${filterInputs.join(";")};${concatRefs.join("")}concat=n=${audioFiles.length}:v=0:a=1[outa]`;
 
   await execFileAsync(ffmpegBin, [
     "-y",
-    "-f",
-    "concat",
-    "-safe",
-    "0",
-    "-i",
-    concatListPath,
-    "-ar",
-    "48000",
-    "-ac",
-    "2",
+    ...inputArgs,
+    "-filter_complex",
+    filterGraph,
+    "-map",
+    "[outa]",
     "-c:a",
     "pcm_s16le",
     intermediateWav,
@@ -127,6 +152,8 @@ export async function concatAndMasterAudio(
     "loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json",
     "-ar",
     "48000",
+    "-ac",
+    "2",
     "-c:a",
     "aac",
     "-b:a",
@@ -147,6 +174,8 @@ export async function concatAndMasterAudio(
     }
   }
 
+  const durationSec = await probeMediaDurationSec(absOut);
+
   return {
     mode: "ffmpeg_aac_loudnorm",
     inputI,
@@ -154,5 +183,6 @@ export async function concatAndMasterAudio(
     targetI: -14,
     targetTp: -1.0,
     outputPath: absOut,
+    durationSec,
   };
 }

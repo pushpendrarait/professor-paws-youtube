@@ -1,43 +1,35 @@
-# Professor Paws & The Curiosity Clues — Tier 2 Automated YouTube Studio
+# Paperclip Autonomous YouTube Studio (`professor-paws-youtube`)
 
-Automated kids (ages 5–10) STEM mystery & interactive riddle YouTube production and publishing studio.
+End-to-end multi-agent YouTube video creation, Google Veo generation, assembly, download, human approval, and automated YouTube publishing platform running on **Paperclip**.
+
+Supports **both** channel modes:
+- **Kids 5–10 STEM (*Professor Paws & The Curiosity Clues*)**: COPPA `selfDeclaredMadeForKids: true`, character-locked storyboards, 10s Clue Clock interactive riddles, and Shorts `Related Video` funnels.
+- **General / Custom Video Ideas**: Enter any topic/idea and generate high-CTR YouTube scripts, Google Veo scenes, mastered voiceover, 1280×720 thumbnails, and YPP-ready SEO metadata (`selfDeclaredMadeForKids: false`).
 
 ## Architecture
-- **Character Bible & Art Direction:** `src/config/character-bible.ts` -> exported to `assets/character-bible.json`
-- **Episode 1 & Shorts Launch Batch:** `src/content/episode-01.ts` & `src/content/episode-01-shorts.ts`
-- **Tier 2 Hybrid Providers:**
-  - `src/providers/elevenlabs.ts`: ElevenLabs Pro multi-character TTS (`+` deterministic offline WAV fallback for local testing)
-  - `src/providers/visuals.ts`: Character-locked Keyframe + I2V Hero Shot prompt & cost manifest generator
-- **Programmatic Remotion & FFmpeg Assembly:**
-  - `src/remotion/compositions/EpisodeLongForm.tsx` (`1920x1080`, 30fps, interactive 10s Clue Clock, word-highlighted captions)
-  - `src/remotion/compositions/ShortTeaser.tsx` (`1080x1920`, 30fps, 9:16 safe-zone layout + Related Video CTA)
-  - `src/remotion/compositions/ThumbnailCanvas.tsx` (`1280x720` PNG < 2MB)
-  - `src/audio/mastering.ts`: FFmpeg `-14 LUFS / -1.0 dBTP` AAC 48kHz loudness mastering
-- **COPPA / Made-for-Kids Safety QA:** `src/qa/coppa-safety-qa.ts`
-- **YouTube Data API v3 Automation:** `src/youtube/auth.ts` & `src/youtube/uploader.ts` (`videos.insert`, `thumbnails.set`, `playlists.insert` / `playlistItems.insert`)
-- **30-Day Launch & Growth Schedule:** `src/growth/launch-calendar.ts`
+- **Paperclip Agent Company (`http://127.0.0.1:3100`):**
+  - `Antigravity Lead` (CEO) coordinating 6 active specialists in `YouTubeChannel`:
+    - `YouTubeMarketResearcher` — CTR hooks, keywords & YPP monetization strategy
+    - `KidsContentProducer` — Structured scene-by-scene scripts & dialogue
+    - `ThumbnailVisualDesigner` — Google Veo scene prompts & 1280×720 thumbnails
+    - `VideoPipelineEngineer` — Google Veo (`predictLongRunning`), multi-tier TTS (`ElevenLabs` → `Gemini TTS` → `Windows Speech`), `-14 LUFS` audio mastering, and FFmpeg / Remotion `.mp4` assembly
+    - `KidsSafetyQAReviewer` — COPPA, YPP policy, and `.mp4` integrity checks
+    - `YouTubeGrowthPublisher` — Human approval gate + YouTube Data API v3 upload (`videos.insert`, `thumbnails.set`, `playlistItems.insert`)
+- **Dedicated Studio Web UI & API (`http://127.0.0.1:3200`):** `src/studio/server.ts` + `web/`
+- **Native Paperclip Plugin (`http://127.0.0.1:3100/ANT/youtube-studio`):** `paperclip-plugin/` (`pushp.youtube-studio`)
 
 ## Quick Start
-1. Copy `.env.example` to `.env` and place your Google Cloud OAuth `client_secret.json` at the repo root (both are gitignored).
-2. Connect your YouTube channel OAuth refresh token locally:
-   ```bash
-   npm run auth:youtube
+1. Ensure Paperclip server is running (`C:\Users\pushp\googlews\paperclip-orchestrator` → `npm start`).
+2. Start the Studio server + Web UI:
+   ```powershell
+   npm install
+   npm run build:web
+   npm run studio:web
    ```
-3. Run typecheck, unit tests, and batch export:
-   ```bash
-   npm run typecheck
-   npm test
-   npm run cli -- export:batch
-   ```
-4. Render deliverables & run COPPA QA:
-   ```bash
-   npm run render:thumb
-   npm run render:short
-   npm run render:episode-preview
-   npm run qa:ep01
-   npm run upload:dry-run
-   ```
-5. Preview interactively in Remotion Studio:
-   ```bash
-   npm run studio
-   ```
+3. Open either UI:
+   - **Dedicated Studio Web UI:** `http://127.0.0.1:3200`
+   - **Paperclip Integrated Plugin:** `http://127.0.0.1:3100/ANT/youtube-studio`
+4. Under **Google Veo & YouTube Auth**:
+   - Add your `GEMINI_API_KEY` (powers Gemini Scripts + Google Veo video generation + Gemini TTS).
+   - Paste your Google Cloud OAuth `client_secret.json` and click **Authorize YouTube Channel (OAuth 2.0)**.
+5. Enter a video idea, watch the Paperclip agents generate the script, Veo video, and full `.mp4`, preview/download the video, and click **Approve & Publish to YouTube**.
